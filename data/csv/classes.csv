@@ -1,0 +1,9 @@
+class_id,class_name,category,instructor_name,day_of_week,capacity
+1,HIIT Burn,Cardio,Coach Maya,Monday,24
+2,Power Vinyasa Yoga,Yoga,Coach Elena,Tuesday,22
+3,Spin & Rhythm,Cycling,Coach Devon,Wednesday,28
+4,Strength Foundations,Strength,Coach Marcus,Thursday,20
+5,Core Pilates,Pilates,Coach Chloe,Friday,18
+6,Saturday Bootcamp,Cardio,Coach Maya,Saturday,30
+7,Sunday Stretch & Restore,Yoga,Coach Elena,Sunday,22
+8,Midday Mobility,Pilates,Coach Chloe,Wednesday,16

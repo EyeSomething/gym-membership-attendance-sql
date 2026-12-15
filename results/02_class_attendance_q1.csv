@@ -1,0 +1,9 @@
+class_name,category,instructor_name,day_of_week,total_bookings,attended_count,attendance_rate_pct
+Spin & Rhythm,Cycling,Coach Devon,Wednesday,838,732,87.4
+Saturday Bootcamp,Cardio,Coach Maya,Saturday,773,655,84.7
+HIIT Burn,Cardio,Coach Maya,Monday,753,649,86.2
+Power Vinyasa Yoga,Yoga,Coach Elena,Tuesday,614,514,83.7
+Strength Foundations,Strength,Coach Marcus,Thursday,514,438,85.2
+Sunday Stretch & Restore,Yoga,Coach Elena,Sunday,513,448,87.3
+Core Pilates,Pilates,Coach Chloe,Friday,381,325,85.3
+Midday Mobility,Pilates,Coach Chloe,Wednesday,227,199,87.7
